@@ -191,7 +191,7 @@ export const App: React.FC = () => {
     <div className="app-shell">
       <header className="topbar">
         <div>
-          <h1>Retirement Planner (Self-Hosted MVP)</h1>
+          <h1>How.To.Die.With.Nothing</h1>
           <div className="topbar-sub">
             Local-only IndexedDB storage · Monthly cash-flow, tax, RMD &amp; IRMAA
             engine · 1,000-trial Monte Carlo
